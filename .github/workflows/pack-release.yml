@@ -1,0 +1,21 @@
+name: Pack release
+on:
+  push:
+    branches: [rilis-paket]
+permissions:
+  contents: write
+jobs:
+  rilis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p lama
+          for l in 1 2 3 4 5; do
+            curl -fsSL --retry 3 -o "lama/n$l.zip" "https://github.com/$GITHUB_REPOSITORY/releases/download/audio-v1/n$l.zip"
+          done
+      - run: python3 rakit.py
+      - run: bash rilis.sh

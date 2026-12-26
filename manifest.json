@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "voice": "ja-JP-Chirp3-HD-Kore",
+  "levels": {
+    "1": {
+      "file": "n1.zip",
+      "bytes": 383537728,
+      "sha256": "5e86af5e3b41733468624a51caa0fafd0828a6d8a353419acd9b58bd5ebc1ac6",
+      "files": 11074,
+      "listening": 1505,
+      "updatedAt": "2026-12-25T14:29:50.151Z"
+    },
+    "2": {
+      "file": "n2.zip",
+      "bytes": 313933409,
+      "sha256": "fbf41b7658338a53aecc0a06212b11724bea5110853858ba1d12d847a926392d",
+      "files": 7305,
+      "listening": 1600,
+      "updatedAt": "2026-12-25T14:29:45.693Z"
+    },
+    "3": {
+      "file": "n3.zip",
+      "bytes": 220899915,
+      "sha256": "23c643375f7868b9dfdfe78b5136df9265bbe4f5e12bda49f6409ac76aef2f6b",
+      "files": 7472,
+      "listening": 1400,
+      "updatedAt": "2026-12-25T14:29:42.065Z"
+    },
+    "4": {
+      "file": "n4.zip",
+      "bytes": 33799455,
+      "sha256": "5e19e7a7b65b7b1446267cb4007cc8b4e9f7002a673cb8d560eae7c117d288b2",
+      "files": 3262,
+      "listening": 0,
+      "updatedAt": "2026-12-25T14:29:39.531Z"
+    },
+    "5": {
+      "file": "n5.zip",
+      "bytes": 35570437,
+      "sha256": "1d52d6ebc5f69bcb587698a7d875780c33e64547dce32388ff5dc9ae16f60204",
+      "files": 3718,
+      "listening": 0,
+      "updatedAt": "2026-12-25T14:29:39.255Z"
+    }
+  }
+}
